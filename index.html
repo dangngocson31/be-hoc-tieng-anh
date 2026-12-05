@@ -201,6 +201,11 @@ h2{margin:.3em 0}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
 @keyframes toast{0%{opacity:0;transform:translate(-50%,10px)}15%,75%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-10px)}}
 @keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+/* ---- Thích ứng máy tính / iPad / điện thoại ---- */
+#app{padding-top:max(12px,env(safe-area-inset-top));padding-bottom:calc(48px + env(safe-area-inset-bottom));padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+.kbdhint{display:none;text-align:center;color:var(--muted);font-size:13px;margin-top:10px}
+@media (hover:hover) and (pointer:fine){.kbdhint{display:block}.opts{counter-reset:o}.opts .opt{position:relative}.opts .opt::before{counter-increment:o;content:counter(o);position:absolute;top:8px;left:10px;font-size:13px;font-weight:800;color:var(--muted);border:2px solid #E9E4F7;border-radius:8px;padding:0 6px;line-height:20px}}
+@media (max-width:520px){.grade-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.gcard{font-size:20px;padding:16px 4px;border-radius:20px}.gcard .ic{font-size:40px}.gcard small{font-size:12px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
