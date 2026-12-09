@@ -25,7 +25,9 @@ button:disabled{cursor:default}
 h2{margin:.3em 0}
 .muted{color:var(--muted)}
 /* top bar */
-.top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:14px;position:sticky;top:0;z-index:10;background:var(--bg,#FFF8EE);padding:8px 0}
+#fabk{position:fixed;right:16px;bottom:calc(20px + env(safe-area-inset-bottom));z-index:30;width:60px;height:60px;border-radius:50%;border:3px solid #fff;background:#FF7A59;color:#fff;font-size:28px;box-shadow:0 6px 16px rgba(0,0,0,.2);opacity:0;pointer-events:none;transition:.2s}
+#fabk.show{opacity:1;pointer-events:auto}
 .top h1{flex:1;font-size:clamp(19px,4vw,28px);margin:0;text-align:center;line-height:1.2}
 .btn-back{width:54px;height:54px;border-radius:16px;background:#fff;box-shadow:var(--sh);font-size:24px;flex:none}
 .star-count{background:#fff;border-radius:999px;padding:10px 16px;box-shadow:var(--sh);font-size:20px;white-space:nowrap;flex:none}
