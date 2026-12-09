@@ -7,10 +7,10 @@
 <meta name="theme-color" content="#FFF7E8">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<title>Bé Vui Học Tiếng Anh</title>
+<title>Bé Vui Học</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
-<meta name="apple-mobile-web-app-title" content="Bé Học TA">
+<meta name="apple-mobile-web-app-title" content="Bé Vui Học">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦉</text></svg>">
@@ -215,6 +215,66 @@ h2{margin:.3em 0}
 .kbdhint{display:none;text-align:center;color:var(--muted);font-size:13px;margin-top:10px}
 @media (hover:hover) and (pointer:fine){.kbdhint{display:block}.opts{counter-reset:o}.opts .opt{position:relative}.opts .opt::before{counter-increment:o;content:counter(o);position:absolute;top:8px;left:10px;font-size:13px;font-weight:800;color:var(--muted);border:2px solid #E9E4F7;border-radius:8px;padding:0 6px;line-height:20px}}
 @media (max-width:520px){.grade-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.gcard{font-size:20px;padding:16px 4px;border-radius:20px}.gcard .ic{font-size:40px}.gcard small{font-size:12px}}
+/* ===== Ba môn: trang chủ, nhiệm vụ, bàn phím số, Toán, Tiếng Việt ===== */
+.mission{background:#fff;border-radius:22px;padding:14px 16px;box-shadow:var(--sh);margin:12px 0}
+.mission .mh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.mission .mh b{font-size:19px}.mission .mh small{color:var(--muted);font-weight:700}
+.mrow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.mis{background:#FBFAFF;border-radius:16px;padding:10px;text-align:center;border:2px solid color-mix(in srgb,var(--c) 30%,#fff)}
+.mis .mic{font-size:28px;display:block}.mis b{display:block;font-size:15px}.mis small{font-weight:800;color:var(--muted)}
+.mis .pb{margin:6px 0 4px}
+.okbal{margin-top:10px;background:#DFF7E9;border-radius:14px;padding:8px 12px;font-weight:800;text-align:center}
+.sgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0}
+.scard{position:relative;background:var(--c);color:#fff;border-radius:26px;padding:22px 10px 16px;text-align:center;box-shadow:0 7px 0 rgba(0,0,0,.18)}
+.scard .ic{font-size:56px;display:block;line-height:1.1}.scard b{display:block;font-size:24px;font-weight:900}.scard small{display:block;font-size:13px;font-weight:700;opacity:.95;margin-top:4px}
+.scard:active{transform:translateY(4px);box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.rib{position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:var(--yel);color:#5a3d00;font-size:13px;font-weight:900;padding:3px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.15);animation:bob 1.6s infinite}
+@media(max-width:560px){.sgrid{grid-template-columns:1fr}.scard{display:flex;align-items:center;gap:14px;text-align:left;padding:16px 18px}.scard .ic{font-size:44px}.scard b{font-size:22px}.rib{left:auto;right:12px;transform:none}.mrow{gap:6px}.mis b{font-size:13px}}
+.sbar{background:#fff;border-radius:16px;padding:10px 14px;box-shadow:var(--sh);margin-bottom:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.sbar .pb{flex:1;min-width:120px;margin:0}
+.prompt.mq{display:flex;align-items:flex-start;justify-content:center;gap:10px;text-align:center}
+.qtext{font-size:clamp(21px,4.4vw,30px);font-weight:800;line-height:1.45;max-width:760px}
+.qtext small{display:block;font-size:15px;margin-top:6px}
+.hl{color:var(--pri-d);background:#FFF1C9;border-radius:6px;padding:0 4px}
+.roman{font-family:Georgia,'Times New Roman',serif;letter-spacing:2px;color:var(--pur-d)}
+.frac{display:inline-block;font-size:1.05em;white-space:nowrap}
+.clock{display:flex;justify-content:center;margin-bottom:6px}.fig{display:flex;justify-content:center;margin-bottom:6px}
+.seq{font-size:40px;letter-spacing:4px;margin-top:8px}
+.bill{display:inline-block;background:#E8F7EE;border:2px solid #9ED9B8;border-radius:8px;padding:2px 8px;margin:2px;font-weight:900;color:#1E7A48;white-space:nowrap}
+.opts.long{grid-template-columns:1fr}
+.opts .opt.txt{padding:14px 16px}
+.kpd{display:flex;justify-content:center;align-items:center;gap:10px;margin:4px 0 14px}
+.kdisp{min-width:200px;min-height:66px;background:#fff;border:3px dashed #CFC8F5;border-radius:18px;font-size:40px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:4px 18px}
+.kdisp.right{border-color:var(--green);background:#DFF7E9}.kdisp.shake{animation:shake .4s}.kdisp.show{border-color:var(--pri);color:var(--pri-d)}
+.kpad .kwide{grid-column:1/-1}
+.powoffer{background:linear-gradient(135deg,#FFF4C2,#FFE0F0);border-radius:22px;padding:16px;margin:14px 0;box-shadow:var(--sh);text-align:center}
+.powoffer .pwi{font-size:46px;animation:pulse 1.2s infinite}
+.powoffer p{margin:6px 0 12px}
+.trophy.chest{animation:pulse 1s 3}
+.soft.wide{width:100%;margin:6px 0}
+.fr{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;line-height:1.05;margin:0 3px;font-weight:900}
+.fr sup{font-size:.8em;border-bottom:2.5px solid currentColor;padding:0 3px;vertical-align:baseline;top:0}
+.fr sub{font-size:.8em;padding:0 3px;vertical-align:baseline;bottom:0}
+.opt .fr{font-size:1.15em}
+.gtabs{display:flex;gap:8px;margin:4px 0 12px}
+.gtabs button{flex:1;height:48px;border-radius:14px;background:#fff;box-shadow:var(--sh);font-size:18px;font-weight:900;color:var(--muted)}
+.gtabs button.on{background:var(--pri);color:#fff}
+.kunit{font-size:24px;font-weight:900;color:var(--muted)}
+.kpad{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:360px;margin:0 auto 12px}
+.kpad button{height:64px;border-radius:16px;background:#fff;box-shadow:var(--sh);font-size:30px;font-weight:900}
+.kpad button:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.1)}
+.kpad .kok{background:var(--green);color:#fff;box-shadow:0 6px 0 var(--green-d)}
+.expl{margin:12px auto;max-width:760px;border-radius:16px;padding:12px 16px;font-size:19px;font-weight:700;line-height:1.5;background:#FFF1C9}
+.expl.ok{background:#DFF7E9}.expl.bad{background:#FFE9E1}
+.passage{background:#fff;border-radius:18px;padding:12px 16px;box-shadow:var(--sh);margin-bottom:12px;font-size:19px;line-height:1.6;max-height:38vh;overflow:auto;-webkit-user-select:text;user-select:text}
+.passage p{margin:6px 0 0}.passage .pspk{width:44px;height:44px;font-size:20px;float:right;margin:0 0 4px 8px}
+.fillq{font-size:clamp(26px,6vw,40px)}
+.blank{display:inline-block;min-width:1.6em;border-bottom:4px solid var(--pri);color:var(--pri);text-align:center}
+.ttab{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.tcol{background:#fff;border-radius:18px;padding:10px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:4px}
+.tcol b{text-align:center;color:var(--blue-d);margin-bottom:4px}
+.trow{font-size:18px;font-weight:800;padding:6px;border-radius:10px;background:#F6F4FF}
+.trow.ok{background:#DFF7E9}.trow.said{outline:2px solid var(--blue)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -231,7 +291,7 @@ h2{margin:.3em 0}
 #khoa button{width:100%;font-size:18px;font-weight:700;padding:13px;border:0;border-radius:12px;background:#FF7A59;color:#fff;cursor:pointer}
 #khoa .err{color:#c62828;min-height:22px;font-weight:600}
 </style>
-<div id="khoa" hidden><div class="kb"><div style="font-size:52px">🔒</div><h1>Bé Vui Học Tiếng Anh</h1>
+<div id="khoa" hidden><div class="kb"><div style="font-size:52px">🔒</div><h1>Bé Vui Học</h1>
 <p>Ứng dụng dành riêng cho gia đình. Nhập <b>mã thiết bị</b> do bố mẹ cấp. Mỗi mã dùng cho một máy, chỉ nhập một lần.</p>
 <input id="kma" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX" maxlength="16" aria-label="Mã thiết bị">
 <div class="err" id="kerr"></div><button id="kok">Mở khóa</button><p id="kwarn" hidden style="margin-top:14px;color:#b45309"></p></div></div>
