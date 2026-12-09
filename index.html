@@ -246,6 +246,37 @@ h2{margin:.3em 0}
 .kpd{display:flex;justify-content:center;align-items:center;gap:10px;margin:4px 0 14px}
 .kdisp{min-width:200px;min-height:66px;background:#fff;border:3px dashed #CFC8F5;border-radius:18px;font-size:40px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:4px 18px}
 .kdisp.right{border-color:var(--green);background:#DFF7E9}.kdisp.shake{animation:shake .4s}.kdisp.show{border-color:var(--pri);color:var(--pri-d)}
+.arq{display:flex;align-items:center;gap:10px;background:#fff;border-radius:20px;padding:10px 14px;box-shadow:var(--sh);margin-bottom:10px;min-height:64px}
+.arq .qtext{flex:1;font-size:21px;font-weight:800;text-align:center}.arq .qtext .fig svg{max-height:150px;width:auto}
+.arq .arb{font-size:36px;animation:bob 2s infinite}.arpic{font-size:54px;line-height:1}.arpic img{height:64px}
+.arf{position:relative;height:min(56vh,520px);min-height:330px;border-radius:24px;overflow:hidden;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.arf .tg{position:absolute;left:0;top:0;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:900;color:#2B2A4C}
+.arf .tg .lb{background:#fff;border-radius:12px;padding:4px 10px;font-size:20px;box-shadow:0 2px 0 rgba(0,0,0,.12);white-space:nowrap;max-width:200px;overflow:hidden;text-overflow:ellipsis}
+.arf .tg.miss{animation:shake .4s}.arf .tg.hit{animation:pop .5s;filter:drop-shadow(0 0 14px #FFE066)}
+.arf .tg.glow .lb{outline:4px solid #FFC83D;animation:pulse 1s infinite}
+.arf.fish{background:linear-gradient(#7CC6FF,#2E86DE)}
+.arf.fish:after{content:'🌿 🪸 🌿 🐚 🌿 🪸';position:absolute;bottom:2px;left:0;right:0;text-align:center;font-size:30px;letter-spacing:12px;pointer-events:none}
+.arf .fish{width:150px;height:68px;border-radius:50% 45% 45% 50%;background:var(--fc);box-shadow:inset -8px -6px 0 rgba(0,0,0,.12)}
+.arf .fish:before{content:'';position:absolute;right:-26px;top:14px;border:20px solid transparent;border-left:30px solid var(--fc)}
+.arf .fish:after{content:'';position:absolute;left:20px;top:18px;width:12px;height:12px;border-radius:50%;background:#2B2A4C;box-shadow:0 0 0 4px #fff}
+.arf .fish.left{transform-origin:center}.arf .fish.left:before{right:auto;left:-26px;border-left:20px solid transparent;border-right:30px solid var(--fc)}.arf .fish.left:after{left:auto;right:20px}
+.arf.balloon{background:linear-gradient(#BFE6FF,#FFF4D6)}
+.arf .balloon{width:84px;height:100px;border-radius:50% 50% 46% 46%;background:var(--bc);box-shadow:inset -10px -10px 0 rgba(0,0,0,.12)}
+.arf .balloon:after{content:'';position:absolute;bottom:-46px;left:41px;width:2px;height:46px;background:#7a7690}
+.arf .balloon .lb{font-size:18px;padding:3px 7px}.arf .balloon.pop{opacity:0;transform:scale(1.4)!important;transition:.3s}
+.arf.mole{background:linear-gradient(#9BE07A,#5FB548);display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:8px;padding:14px}
+.arf .hole{position:relative;overflow:hidden;border-radius:50% 50% 18px 18px / 30% 30% 18px 18px}
+.arf .hole:after{content:'';position:absolute;left:8%;right:8%;bottom:6px;height:34px;border-radius:50%;background:#4A2F1B;z-index:2}
+.arf .mole{position:absolute;left:50%;top:auto;bottom:-120px;width:96px;height:110px;margin-left:-48px;border-radius:48px 48px 20px 20px;background:#B07A4A;transition:bottom .25s;flex-direction:column;z-index:1}
+.arf .mole:before{content:'🐹';font-size:40px;line-height:1}.arf .mole.up{bottom:14px}.arf .mole .lb{font-size:17px;padding:2px 6px;max-width:92px}
+.arf.race{background:#5FB548}
+.arf .road{position:absolute;left:4%;right:4%;top:0;bottom:0;background:#55575f;display:flex;justify-content:space-evenly}
+.arf .road i{width:6px;background:repeating-linear-gradient(#fff 0 26px,transparent 26px 52px)}
+.arf .car{position:absolute;bottom:18px;font-size:58px;transform:rotate(-90deg);transition:left .2s;z-index:3}
+.arf .gate{width:30%;height:58px;background:#FFC83D;border-radius:14px;box-shadow:0 4px 0 #d49b00}
+.arf .gate .lb{background:transparent;box-shadow:none;font-size:21px}
+.buddies{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}.buddies button{font-size:42px;height:70px;border-radius:18px;background:#F4F1FF}.buddies button.on{outline:4px solid var(--pri)}
+.hello-card .mascot{cursor:pointer}
 .kpad .kwide{grid-column:1/-1}
 .powoffer{background:linear-gradient(135deg,#FFF4C2,#FFE0F0);border-radius:22px;padding:16px;margin:14px 0;box-shadow:var(--sh);text-align:center}
 .powoffer .pwi{font-size:46px;animation:pulse 1.2s infinite}
