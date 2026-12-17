@@ -193,7 +193,7 @@ h2{margin:.3em 0}
 .note.warn{background:#FFE1E1}
 .danger{background:#FFE1E1;color:#B3261E;box-shadow:0 4px 0 #F3B9B5}
 /* toast, overlay, confetti */
-.toast{position:fixed;left:50%;bottom:9%;transform:translate(-50%,0);background:#fff;padding:14px 26px;border-radius:999px;font-size:24px;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.15);z-index:50;animation:toast 1.2s forwards;white-space:nowrap;pointer-events:none}
+.toast{position:fixed;left:50%;bottom:9%;transform:translate(-50%,0);background:#fff;padding:14px 26px;border-radius:999px;font-size:24px;font-weight:900;box-shadow:0 10px 30px rgba(0,0,0,.15);z-index:50;animation:toast 1.2s forwards;white-space:normal;width:max-content;max-width:calc(100vw - 32px);text-align:center;font-size:clamp(17px,4.6vw,24px);pointer-events:none}
 .toast.ok{color:var(--green-d)}.toast.no{color:var(--pri-d)}
 .overlay{position:fixed;inset:0;background:rgba(43,42,76,.45);display:flex;align-items:center;justify-content:center;z-index:60;padding:20px}
 .overlay .box{background:#fff;border-radius:28px;padding:26px;text-align:center;max-width:420px;width:100%}
